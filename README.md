@@ -36,5 +36,5 @@ A model should be judged by what it can reproduce reliably, not how impressive i
 
 ## Publication links
 
-Add the URL of your matching Medium article after publication. Keep this as a paper-review and educational-analysis entry rather than presenting it as original scientific research.
+https://biodecoded27.medium.com/growing-a-miniature-model-of-the-human-brain-61fd14107b9d
 
